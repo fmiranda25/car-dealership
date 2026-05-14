@@ -1,6 +1,7 @@
 ﻿package com.pluralsight;
 
 import java.util.ArrayList;
+import java.util.List;
 
 public class Dealership {
     private String name;
@@ -9,7 +10,6 @@ public class Dealership {
     private ArrayList<Vehicle> inventory;
 
     public Dealership(String name, String address, String phone, ArrayList<Vehicle> inventory) {
-        this.inventory = inventory;
         this.name = name;
         this.address = address;
         this.phone = phone;
@@ -39,39 +39,39 @@ public class Dealership {
         this.phone = phone;
     }
 
-    public ArrayList<Vehicle> getVehiclesByPrice(int min, int max) {
+    public List<Vehicle> getVehiclesByPrice(int min, int max) {
         return null;
     }
 
-    public ArrayList<Vehicle> getVehiclesByMakeModel(String make, String model) {
+    public List<Vehicle> getVehiclesByMakeModel(String make, String model) {
         return null;
     }
 
-    public ArrayList<Vehicle> getVehiclesByYear(int min, int max) {
+    public List<Vehicle> getVehiclesByYear(int min, int max) {
         return null;
     }
 
-    public ArrayList<Vehicle> getVehiclesByColor(String color) {
+    public List<Vehicle> getVehiclesByColor(String color) {
         return null;
     }
 
-    public ArrayList<Vehicle> getVehiclesByMileage(int min, int max) {
+    public List<Vehicle> getVehiclesByMileage(int min, int max) {
         return null;
     }
 
-    public ArrayList<Vehicle> getVehiclesByType(String vehicleType) {
+    public List<Vehicle> getVehiclesByType(String vehicleType) {
         return null;
     }
 
-    public ArrayList<Vehicle> getAllVehicles() {
+    public List<Vehicle> getAllVehicles() {
         return null;
     }
 
-    public void addVehicle(ArrayList<Vehicle> vehicle) {
+    public void addVehicle(List<Vehicle> vehicle) {
 
     }
 
-    public void removeVehicle(ArrayList<Vehicle> vehicle) {
+    public void removeVehicle(List<Vehicle> vehicle) {
 
     }
 

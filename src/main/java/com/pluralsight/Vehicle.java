@@ -10,6 +10,10 @@ public class Vehicle {
     private int odometer;
     private double price;
 
+    public Vehicle() {
+
+    }
+
     public Vehicle(int vin, int year, String make, String model, String vehicleType, String color, int odometer, double price) {
 
     }
